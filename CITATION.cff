@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Live Score State Reconciliation"
+authors:
+  - name: "Orbistats Developer Ecosystem"
+version: "0.1.0"
+date-released: "2026-12-31"
+url: "https://github.com/orbistats/live-score-state-reconciliation"

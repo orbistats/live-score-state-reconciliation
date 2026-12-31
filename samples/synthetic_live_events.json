@@ -1,0 +1,71 @@
+{
+  "_comment": "SYNTHETIC sample data only. Not real Orbistats feed payloads. For educational use.",
+  "match_id": "synth-match-001",
+  "events": [
+    {
+      "event_id": "synth-match-001:0:period_start",
+      "match_id": "synth-match-001",
+      "sequence": 0,
+      "event_type": "period_start",
+      "timestamp": "2026-12-31T15:00:00+00:00",
+      "home_score": 0,
+      "away_score": 0,
+      "period": "first_half",
+      "minute": 0,
+      "source": "synthetic",
+      "schema_version": "1.0"
+    },
+    {
+      "event_id": "synth-match-001:1:score_update",
+      "match_id": "synth-match-001",
+      "sequence": 1,
+      "event_type": "score_update",
+      "timestamp": "2026-12-31T15:12:00+00:00",
+      "home_score": 1,
+      "away_score": 0,
+      "period": "first_half",
+      "minute": 12,
+      "source": "synthetic",
+      "schema_version": "1.0"
+    },
+    {
+      "event_id": "synth-match-001:2:score_update",
+      "match_id": "synth-match-001",
+      "sequence": 2,
+      "event_type": "score_update",
+      "timestamp": "2026-12-31T15:28:00+00:00",
+      "home_score": 1,
+      "away_score": 1,
+      "period": "first_half",
+      "minute": 28,
+      "source": "synthetic",
+      "schema_version": "1.0"
+    },
+    {
+      "event_id": "synth-match-001:3:score_update",
+      "match_id": "synth-match-001",
+      "sequence": 3,
+      "event_type": "score_update",
+      "timestamp": "2026-12-31T15:55:00+00:00",
+      "home_score": 2,
+      "away_score": 1,
+      "period": "second_half",
+      "minute": 55,
+      "source": "synthetic",
+      "schema_version": "1.0"
+    },
+    {
+      "event_id": "synth-match-001:4:period_end",
+      "match_id": "synth-match-001",
+      "sequence": 4,
+      "event_type": "period_end",
+      "timestamp": "2026-12-31T16:00:00+00:00",
+      "home_score": 2,
+      "away_score": 1,
+      "period": "finished",
+      "minute": 90,
+      "source": "synthetic",
+      "schema_version": "1.0"
+    }
+  ]
+}

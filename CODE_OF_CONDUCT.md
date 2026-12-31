@@ -1,0 +1,5 @@
+# Code of Conduct
+
+Be respectful, constructive and inclusive. Harassment or discrimination of any kind is not tolerated.
+
+Report concerns to the maintainers via the security or support channels listed in the repository.
